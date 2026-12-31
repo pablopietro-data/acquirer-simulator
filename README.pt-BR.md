@@ -4,6 +4,8 @@ Uma API de acquirer de mentira que gera pagamentos, MDR, splits, chargebacks e p
 
 Só biblioteca padrão do Python. Versão 3.10 ou mais nova, nada para instalar.
 
+*English: [README.md](README.md)*
+
 ## Por que existe
 
 Quase todo projeto de conciliação começa com o arquivo do acquirer já no disco. A parte que interessa, o dinheiro que o acquirer diz que vai pagar contra o dinheiro que de fato caiu, chega como fixture e nunca é explicada.

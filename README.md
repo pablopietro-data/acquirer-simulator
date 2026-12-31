@@ -4,6 +4,8 @@ A fake acquirer API that produces payments, MDR, splits, chargebacks and payouts
 
 Standard library only. Python 3.10 or newer, nothing to install.
 
+*Português: [README.pt-BR.md](README.pt-BR.md)*
+
 ## Why this exists
 
 Most reconciliation projects start with the acquirer file already sitting on disk. The interesting part, the money the acquirer says it will pay versus the money that actually arrived, arrives as a fixture and is never explained.
