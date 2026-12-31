@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/acquirer_payments.json
+data/acquirer_payouts.json

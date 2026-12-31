@@ -1,0 +1,10 @@
+payout_id,rule,detail,amount
+po_000204,SPLIT_CREDIT,2 credits on 2026-11-11 adding up to R$ 675.78,675.78
+po_000229,SETTLEMENT_DELAY,"expected 2026-11-16, credited 2026-11-18 (+2 days)",538.11
+po_000251,SETTLEMENT_DELAY,"expected 2026-11-20, credited 2026-11-22 (+2 days)",4822.47
+po_000330,SETTLEMENT_DELAY,"expected 2026-12-07, credited 2026-12-09 (+2 days)",2408.33
+po_000348,SPLIT_CREDIT,2 credits on 2026-12-10 adding up to R$ 3738.20,3738.20
+po_000001,CONSOLIDATED_CREDIT,credited together with 1 other settlement date on 2026-10-02 (document CONSOL-acct_centro-2026-10-02),1380.65
+po_000006,CONSOLIDATED_CREDIT,credited together with 1 other settlement date on 2026-10-02 (document CONSOL-acct_centro-2026-10-02),3363.54
+po_000011,CONSOLIDATED_CREDIT,credited together with 1 other settlement date on 2026-10-04 (document CONSOL-acct_centro-2026-10-04),2672.42
+po_000016,CONSOLIDATED_CREDIT,credited together with 1 other settlement date on 2026-10-04 (document CONSOL-acct_centro-2026-10-04),3133.22

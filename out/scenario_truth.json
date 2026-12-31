@@ -1,0 +1,156 @@
+[
+  {
+    "kind": "acquirer_fee_overcharge",
+    "payout_id": "po_000195",
+    "recipient": "acct_online",
+    "settlement_date": "2026-11-09",
+    "expected_category": "MDR_OVERCHARGE",
+    "amount": "40.34"
+  },
+  {
+    "kind": "acquirer_fee_overcharge",
+    "payout_id": "po_000196",
+    "recipient": "acct_shopping",
+    "settlement_date": "2026-11-09",
+    "expected_category": "MDR_OVERCHARGE",
+    "amount": "30.78"
+  },
+  {
+    "kind": "acquirer_fee_overcharge",
+    "payout_id": "po_000010",
+    "recipient": "acct_shopping",
+    "settlement_date": "2026-10-02",
+    "expected_category": "MDR_OVERCHARGE",
+    "amount": "5.98"
+  },
+  {
+    "kind": "acquirer_fee_overcharge",
+    "payout_id": "po_000312",
+    "recipient": "acct_marketplace",
+    "settlement_date": "2026-12-03",
+    "expected_category": "MDR_OVERCHARGE",
+    "amount": "1.26"
+  },
+  {
+    "kind": "acquirer_fee_overcharge",
+    "payout_id": "po_000190",
+    "recipient": "acct_online",
+    "settlement_date": "2026-11-08",
+    "expected_category": "MDR_OVERCHARGE",
+    "amount": "34.39"
+  },
+  {
+    "kind": "acquirer_fee_overcharge",
+    "payout_id": "po_000044",
+    "recipient": "acct_centro",
+    "settlement_date": "2026-10-10",
+    "expected_category": "MDR_OVERCHARGE",
+    "amount": "12.11"
+  },
+  {
+    "kind": "acquirer_fee_overcharge",
+    "payout_id": "po_000219",
+    "recipient": "acct_marketplace",
+    "settlement_date": "2026-11-14",
+    "expected_category": "MDR_OVERCHARGE",
+    "amount": "3.47"
+  },
+  {
+    "kind": "acquirer_fee_overcharge",
+    "payout_id": "po_000145",
+    "recipient": "acct_online",
+    "settlement_date": "2026-10-30",
+    "expected_category": "MDR_OVERCHARGE",
+    "amount": "11.46"
+  },
+  {
+    "kind": "short_credit",
+    "payout_id": "po_000042",
+    "expected_category": "AMOUNT_MISMATCH",
+    "amount": "87.40"
+  },
+  {
+    "kind": "split_credit",
+    "payout_id": "po_000204",
+    "expected_category": "SPLIT_CREDIT"
+  },
+  {
+    "kind": "duplicate_credit",
+    "payout_id": "po_000208",
+    "expected_category": "DUPLICATE_CREDIT",
+    "amount": "55.69"
+  },
+  {
+    "kind": "short_credit",
+    "payout_id": "po_000225",
+    "expected_category": "AMOUNT_MISMATCH",
+    "amount": "12.05"
+  },
+  {
+    "kind": "late_credit",
+    "payout_id": "po_000229",
+    "expected_category": "SETTLEMENT_DELAY",
+    "days": 2
+  },
+  {
+    "kind": "payout_not_credited",
+    "payout_id": "po_000250",
+    "expected_category": "PAYOUT_NOT_CREDITED",
+    "amount": "4417.04"
+  },
+  {
+    "kind": "late_credit",
+    "payout_id": "po_000251",
+    "expected_category": "SETTLEMENT_DELAY",
+    "days": 2
+  },
+  {
+    "kind": "payout_not_credited",
+    "payout_id": "po_000258",
+    "expected_category": "PAYOUT_NOT_CREDITED",
+    "amount": "83.14"
+  },
+  {
+    "kind": "duplicate_credit",
+    "payout_id": "po_000316",
+    "expected_category": "DUPLICATE_CREDIT",
+    "amount": "70.62"
+  },
+  {
+    "kind": "late_credit",
+    "payout_id": "po_000330",
+    "expected_category": "SETTLEMENT_DELAY",
+    "days": 2
+  },
+  {
+    "kind": "payout_not_credited",
+    "payout_id": "po_000346",
+    "expected_category": "PAYOUT_NOT_CREDITED",
+    "amount": "60.77"
+  },
+  {
+    "kind": "split_credit",
+    "payout_id": "po_000348",
+    "expected_category": "SPLIT_CREDIT"
+  },
+  {
+    "kind": "consolidated_credit",
+    "payout_id": "po_000001",
+    "expected_category": "CONSOLIDATED_CREDIT"
+  },
+  {
+    "kind": "consolidated_credit",
+    "payout_id": "po_000006",
+    "expected_category": "CONSOLIDATED_CREDIT"
+  },
+  {
+    "kind": "consolidated_credit",
+    "payout_id": "po_000011",
+    "expected_category": "CONSOLIDATED_CREDIT"
+  },
+  {
+    "kind": "consolidated_credit",
+    "payout_id": "po_000016",
+    "expected_category": "CONSOLIDATED_CREDIT"
+  }
+]

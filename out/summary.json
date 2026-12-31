@@ -1,0 +1,68 @@
+{
+  "cutoff": "2026-12-15",
+  "payments": 2637,
+  "payouts": 371,
+  "statement_lines": 370,
+  "items": 373,
+  "matched_exact": 349,
+  "resolved": 9,
+  "divergences": 15,
+  "unexplained": 0,
+  "exact_match_rate_pct": 93.6,
+  "auto_resolution_rate_pct": 96.0,
+  "closing_rate_pct": 100.0,
+  "gross_amount": "917124.71",
+  "net_amount": "892748.31",
+  "credited_amount": "888087.91",
+  "fee_amount": "24376.40",
+  "divergence_value": "4926.50",
+  "acquirer_owes": "4800.19",
+  "merchant_owes": "126.31",
+  "by_category": [
+    {
+      "category": "MDR_OVERCHARGE",
+      "items": 8,
+      "amount": "139.79"
+    },
+    {
+      "category": "PAYOUT_NOT_CREDITED",
+      "items": 3,
+      "amount": "4560.95"
+    },
+    {
+      "category": "AMOUNT_MISMATCH",
+      "items": 2,
+      "amount": "99.45"
+    },
+    {
+      "category": "DUPLICATE_CREDIT",
+      "items": 2,
+      "amount": "126.31"
+    }
+  ],
+  "by_rule": [
+    {
+      "rule": "CONSOLIDATED_CREDIT",
+      "items": 4,
+      "amount": "10549.83"
+    },
+    {
+      "rule": "SETTLEMENT_DELAY",
+      "items": 3,
+      "amount": "7768.91"
+    },
+    {
+      "rule": "SPLIT_CREDIT",
+      "items": 2,
+      "amount": "4413.98"
+    }
+  ],
+  "in_transit_payouts": 74,
+  "in_transit_value": "208158.41",
+  "period": {
+    "start": "2026-10-01",
+    "end": "2026-11-30"
+  },
+  "seed": 20261230,
+  "planted_defects": 24
+}

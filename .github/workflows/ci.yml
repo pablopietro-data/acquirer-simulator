@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run the test suite
+        run: python -m unittest discover -s tests -t . -v
+
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run the demo
+        run: python scripts/run_all.py
+      - name: Check the closing rate and the unexplained count
+        run: |
+          python - <<'PY'
+          import json
+          summary = json.load(open("out/summary.json"))
+          print("items", summary["items"], "closing", summary["closing_rate_pct"],
+                "unexplained", summary["unexplained"])
+          assert summary["unexplained"] == 0, summary
+          assert summary["closing_rate_pct"] >= 99.9, summary
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reconciliation
+          path: out
