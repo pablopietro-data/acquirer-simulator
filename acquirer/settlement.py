@@ -11,7 +11,7 @@ from __future__ import annotations
 
 from decimal import Decimal
 
-from . import config, fees
+from . import config
 from .models import Payout, PayoutLine
 from .store import Store, new_id
 

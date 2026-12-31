@@ -1,7 +1,7 @@
 import unittest
 from decimal import Decimal
 
-from acquirer import config, fees
+from acquirer import fees
 
 
 class FeeRateTest(unittest.TestCase):
